@@ -1,0 +1,22 @@
+# --- Core Web Framework ---
+fastapi
+uvicorn[standard]
+pydantic
+
+# --- AI & Vision Stack ---
+# Modern SDK for Gemini (replaces the deprecated google-generativeai)
+google-genai
+# Image processing for multimodal ingestion
+pillow
+
+# --- Environment & Security ---
+# Manages the .env file for the API key
+python-dotenv
+
+# --- Local Simulator Tools ---
+# Used in simulate_alert.py to fire webhooks
+requests
+# Used in simulate_alert.py to draw the mock metric graphs
+matplotlib
+# --- Vector Math for RAG ---
+numpy
